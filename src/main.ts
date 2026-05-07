@@ -5,7 +5,7 @@ import { initializeEnv } from "./config/env.config.js";
 
 async function main() {
   void initializeEnv();
-  void (await connectToMongoDb());
+  void connectToMongoDb();
   void RedisClient.connect();
   bootstrap();
 }
